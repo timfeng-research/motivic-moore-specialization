@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the version of the working draft you used."
+message: "The December 9 merged manuscript is the preferred citation. The v1 tag preserves the original citation for historical use."
 title: "Specialization of the mod-2 motivic Moore spectrum in mixed characteristic (0,2) and absolute purity"
 authors:
   - family-names: Feng
@@ -20,7 +20,7 @@ preferred-citation:
       given-names: Mengzhudong
     - family-names: Yin
       given-names: Haoran
-  title: "Specialization of the mod-2 motivic Moore spectrum in mixed characteristic (0,2) and absolute purity"
+  title: "Absolute purity for integral motivic cohomology and the motivic sphere"
   year: 2026
-  notes: "Working draft, version 1, December 7, 2026."
-  url: "https://github.com/timfeng-research/motivic-moore-specialization/releases/tag/v1"
+  notes: "Working draft, version 2, December 9, 2026."
+  url: "https://github.com/timfeng-research/motivic-absolute-purity/releases/tag/v2"
